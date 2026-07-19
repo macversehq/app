@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAC Growth Dashboard</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Satoshi:wght@400;700&display=swap');
+        
+        body { margin: 0; padding: 0; font-family: 'Satoshi', sans-serif; background: #fcfcfc; }
+        .mac-dashboard { max-width: 375px; margin: 40px auto; padding: 20px; position: relative; z-index: 1; }
+        .card { background: #ffffff; padding: 1.5rem; border-radius: 20px; border: 1px solid #f0f0f0; margin-bottom: 20px; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.08); }
+        .bar { width: 25px; border-radius: 6px; animation: loadBar 1s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+        @keyframes loadBar { from { height: 0; opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+
+<!-- ব্যাকগ্রাউন্ড ডেকোরেশন -->
+<div style="position: fixed; width: 100%; height: 100%; z-index: -1; background: #fcfcfc; overflow: hidden;">
+    <div style="position: absolute; top: 10%; left: 10%; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle, rgba(255,127,80,0.2), transparent); filter: blur(40px);"></div>
+    <div style="position: absolute; bottom: 10%; right: 10%; width: 250px; height: 250px; border-radius: 50%; background: radial-gradient(circle, rgba(32,178,170,0.2), transparent); filter: blur(50px);"></div>
+</div>
+
+<div class="mac-dashboard">
+    <!-- Account Section -->
+    <div class="card">
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <div style="width: 50px; height: 50px; background: #f0f0f0; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">MAC</div>
+            <div>
+                <h3 style="margin: 0; font-size: 1.1rem;">Milon Ahmed Chowdhury</h3>
+                <p style="margin: 0; font-size: 0.85rem; color: #888;">Growth Strategist | 3+ Years Exp</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Metric Card -->
+    <div class="card" style="text-align: center;">
+        <h3 style="font-size: 0.9rem; margin-bottom: 15px;">Performance Summary</h3>
+        <div style="width: 100px; height: 100px; border: 6px solid #20b2aa; border-radius: 50%; margin: 0 auto; display: flex; align-items: center; justify-content: center; font-weight: bold;">85%</div>
+    </div>
+
+    <!-- Usage Summary -->
+    <div class="card">
+        <h4 style="margin: 0 0 15px 0; font-size: 0.9rem; color: #666;">Strategy Impact</h4>
+        <div style="display: flex; align-items: flex-end; gap: 12px; height: 100px;">
+            <div class="bar" style="background: #ff7f50; height: 60%;"></div>
+            <div class="bar" style="background: #9370db; height: 80%;"></div>
+            <div class="bar" style="background: #20b2aa; height: 95%;"></div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
